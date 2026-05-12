@@ -1,0 +1,21 @@
+# Database
+data/
+*.db
+
+# MLflow
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+
+# Logs
+logs/
+
+# Models (optional — comment out if you want to push trained models)
+models/*.json
+models/*.pkl
+models/*.joblib
